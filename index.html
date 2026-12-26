@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#101311"><meta name="mobile-web-app-capable" content="yes"><meta name="referrer" content="no-referrer"><title>恰好 · Justframe</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<main>
+<header><strong><i data-i="Aperture"></i>恰好</strong>
+<button id="ref" aria-label="跟拍参考图" title="跟拍参考图"><i data-i="Images"></i>参考图</button>
+<input id="upload" type="file" hidden accept="image/*">
+<button id="ratio" aria-label="画幅">3:4</button>
+<button id="grid" aria-label="九宫格" title="九宫格"><i data-i="Grid3X3"></i></button>
+<button id="level" aria-label="水平仪" title="水平仪"><i data-i="Ratio"></i></button>
+</header>
+<section id="view">
+<div id="finder">
+ <video id="video" playsinline muted autoplay></video>
+ <img id="photo" src="meadow.jpg" alt="取景练习">
+ <div class="shade"></div>
+ <svg id="hud" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg>
+ <div id="info"><button id="pick" aria-label="换练习照"><i data-i="Image"></i>练习</button><input id="file" type="file" accept="image/*" hidden><button id="tip" aria-live="polite" title="辅助取景">加载构图…</button><button id="hide" aria-label="隐藏辅助" title="显示或隐藏辅助"><i data-i="Eye"></i></button></div>
+ <div id="bottom"><button id="swap" aria-label="左右构图" title="左右构图"><i data-i="FlipHorizontal"></i></button><div class="zoom"><button id="minus" aria-label="缩小">−</button><button id="scale">1×</button><button id="plus" aria-label="放大">+</button></div><button id="talk" aria-label="语音提示" title="语音提示"><i data-i="UserRound"></i></button></div>
+ <div id="flash"></div>
+ <span id="count"></span>
+</div></section>
+<footer>
+<div id="modes"></div>
+<div id="controls"><button id="album" aria-label="照片"><i data-i="Images"></i></button>
+<button id="auto" aria-label="对齐自动拍" title="对齐自动拍"><i data-i="Timer"></i><small>自动</small></button>
+<button id="snap" aria-label="拍照"><b></b></button>
+<button id="turn" aria-label="翻转镜头" title="翻转镜头"><i data-i="SwitchCamera"></i></button>
+<button id="cam" aria-label="打开相机"><i data-i="Camera"></i></button>
+</div>
+<div id="hint">点上方提示试构图 · 相机开拍</div>
+</footer>
+</main>
+<dialog id="viewer"></dialog><output id="toast" hidden></output>
+<script type="module" src="app.js"></script></body></html>
